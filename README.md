@@ -1,8 +1,16 @@
-A curated list of Liquid Network resources, libraries, tools and applications. Liquid Network is a Bitcoin layer-2 (technically sidechain) enabling the issuance of security tokens and other digital assets.
+---
+title: "Liquid Network"
+description: "The Liquid Network is a Bitcoin sidechain for fast, confidential settlement and issued assets. One-minute blocks; two confirmations settle a transfer."
+permalink: /
+---
+
+# Liquid Network
 
 ## What is the Liquid Network?
 
-The Liquid Network is a Bitcoin sidechain operated by a federation of functionaries. It enables faster settlement (2-minute blocks vs Bitcoin's 10-minute), confidential transactions (amounts and asset types are blinded), and supports issuing custom assets; L-BTC is the 1:1 BTC-pegged asset. It's run by Blockstream and partner exchanges; trust is distributed across the federation rather than a single operator.
+The Liquid Network is an open-source Bitcoin sidechain for fast, confidential settlement and issued assets. It uses a federated consensus model called Strong Federations: functionaries take turns proposing a block every minute, and a threshold of blocksigners must sign each block. A transfer is final after two confirmations, and settles in two to three minutes when the network is functioning normally. Amounts and asset types are hidden by default. Issued assets can represent stablecoins, tokenized securities, and bonds. L-BTC is Liquid Bitcoin: each unit has an equivalent amount of bitcoin secured by the functionary operators.
+
+Members (exchanges, financial institutions, and Bitcoin companies) operate the network. Blockstream is the technical provider, not the sole operator. Bitcoin moves between Bitcoin and Liquid by a two-way peg.
 
 ## Where to start
 
