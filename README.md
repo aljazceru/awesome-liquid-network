@@ -91,6 +91,7 @@ This list tracks wallets, libraries, asset platforms, and tools in the Liquid ec
 - [price-oracle](https://github.com/BlockstreamResearch/price-oracle)![stars](https://img.shields.io/github/stars/BlockstreamResearch/price-oracle.svg?style=social) - Federated price oracle for the Liquid Network, enforced by Simplicity covenants.
 - [simplicity-contracts](https://github.com/BlockstreamResearch/simplicity-contracts)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicity-contracts.svg?style=social) - SimplicityHL contracts examples — reference implementations for SimplicityHL contracts on Elements/Liquid.
 - [simplicity-lending](https://github.com/BlockstreamResearch/simplicity-lending)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicity-lending.svg?style=social) - A minimal p2p lending protocol written in SimplicityHL.
+- [simplicity-lending-v2](https://github.com/BlockstreamResearch/simplicity-lending-v2)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicity-lending-v2.svg?style=social) - A p2p lending protocol with oracle and liquidations written in SimplicityHL.
 
 
 ### Libraries
