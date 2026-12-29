@@ -86,12 +86,14 @@ This list tracks wallets, libraries, asset platforms, and tools in the Liquid ec
 - [samplicity](https://github.com/gmikeska/samplicity)![stars](https://img.shields.io/github/stars/gmikeska/samplicity.svg?style=social) - Web app for deploying Simplicity-based P2PKH addresses on Elements/Liquid networks
 - [Blitz POS](https://github.com/BlitzWallet/blitz-wallet-pos)![stars](https://img.shields.io/github/stars/BlitzWallet/blitz-wallet-pos.svg?style=social) - Point-of-sale online platform for receiving Bitcoin (with Liquid support)
 - [LiquidBridge](https://github.com/soluiris/LiquidBridge) - Cross-chain AMM for synthetic swapping of Liquid Network BTC against STX and Stacks-native assets
-- [liquid-recovery](https://github.com/PraneethGunas/liquid-recovery) - BIP39 mnemonic recovery tool for Liquid Network using a local Elements node
 - [simplicity-attestation](https://github.com/brunocapelao/simplicity-attestation) - On-chain certificate system with hierarchical delegation using Simplicity on Liquid Network
 - [price-oracle](https://github.com/BlockstreamResearch/price-oracle)![stars](https://img.shields.io/github/stars/BlockstreamResearch/price-oracle.svg?style=social) - Federated price oracle for the Liquid Network, enforced by Simplicity covenants.
 - [simplicity-contracts](https://github.com/BlockstreamResearch/simplicity-contracts)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicity-contracts.svg?style=social) - SimplicityHL contracts examples — reference implementations for SimplicityHL contracts on Elements/Liquid.
 - [simplicity-lending](https://github.com/BlockstreamResearch/simplicity-lending)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicity-lending.svg?style=social) - A minimal p2p lending protocol written in SimplicityHL.
 - [simplicity-lending-v2](https://github.com/BlockstreamResearch/simplicity-lending-v2)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicity-lending-v2.svg?style=social) - A p2p lending protocol with oracle and liquidations written in SimplicityHL.
+- [liq2any](https://github.com/SwapMarket/liq2any)![stars](https://img.shields.io/github/stars/SwapMarket/liq2any.svg?style=social) - Non-custodial Liquid USDt swaps to Polygon, plus L-BTC trades on Liquid mainnet.
+- [simplicity-opt](https://github.com/notnout/simplicity-opt)![stars](https://img.shields.io/github/stars/notnout/simplicity-opt.svg?style=social) - Compile-time optimizer that rewrites Simplicity programs to cut Liquid transaction weight.
+- [go-simplicity](https://github.com/0ceanSlim/go-simplicity)![stars](https://img.shields.io/github/stars/0ceanSlim/go-simplicity.svg?style=social) - Go transpiler to SimplicityHL with Elements amount and issuance jets and a CLI.
 
 
 ### Libraries
@@ -121,7 +123,7 @@ This list tracks wallets, libraries, asset platforms, and tools in the Liquid ec
 - [Marina](https://github.com/vulpemventures/marina) - Browser extension wallet
 - [Jade](https://blockstream.com/jade/) - Hardware wallet supporting Liquid Network
 - [Green](https://blockstream.com/app/) - Blockstream's Green wallet  
-- [Aqua](https://aquawallet.io/) - Aqua wallet 
+- [Aqua](https://aqua.net/) - JAN3 wallet for Bitcoin and Liquid
 - [Bull Bitcoin](https://wallet.bullbitcoin.com/en) - Bull Bitcoin wallet
 - [SideSwap](https://sideswap.io/) - Wallet for managing assets
 - [IbisWallet](https://github.com/aeonBTC/IbisWallet)![stars](https://img.shields.io/github/stars/aeonBTC/IbisWallet.svg?style=social) - Android Bitcoin wallet with Liquid Network support
