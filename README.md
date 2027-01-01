@@ -104,6 +104,9 @@ This list tracks wallets, libraries, asset platforms, and tools in the Liquid ec
 - [simplicity-contracts](https://github.com/BlockstreamResearch/simplicity-contracts)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicity-contracts.svg?style=social) - SimplicityHL contracts examples — reference implementations for SimplicityHL contracts on Elements/Liquid.
 - [simplicity-lending](https://github.com/BlockstreamResearch/simplicity-lending)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicity-lending.svg?style=social) - A minimal p2p lending protocol written in SimplicityHL.
 - [simplicity-lending-v2](https://github.com/BlockstreamResearch/simplicity-lending-v2)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicity-lending-v2.svg?style=social) - A p2p lending protocol with oracle and liquidations written in SimplicityHL.
+- [liq2any](https://github.com/SwapMarket/liq2any)![stars](https://img.shields.io/github/stars/SwapMarket/liq2any.svg?style=social) - Non-custodial Liquid USDt swaps to Polygon, plus L-BTC trades on Liquid mainnet.
+- [simplicity-opt](https://github.com/notnout/simplicity-opt)![stars](https://img.shields.io/github/stars/notnout/simplicity-opt.svg?style=social) - Compile-time optimizer that rewrites Simplicity programs to cut Liquid transaction weight.
+- [go-simplicity](https://github.com/0ceanSlim/go-simplicity)![stars](https://img.shields.io/github/stars/0ceanSlim/go-simplicity.svg?style=social) - Go transpiler to SimplicityHL with Elements amount and issuance jets and a CLI.
 - [Simplicity IDE](https://ide.simplicity-lang.org/) - Browser IDE for writing and testing SimplicityHL contracts
 - [simplicity-webide](https://github.com/BlockstreamResearch/simplicity-webide)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicity-webide.svg?style=social) - Source for the browser-based SimplicityHL IDE
 - [simplicityhl-lsp](https://github.com/BlockstreamResearch/simplicityhl-lsp)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicityhl-lsp.svg?style=social) - Language server for SimplicityHL
@@ -113,9 +116,7 @@ This list tracks wallets, libraries, asset platforms, and tools in the Liquid ec
 - [hal-simplicity](https://github.com/BlockstreamResearch/hal-simplicity)![stars](https://img.shields.io/github/stars/BlockstreamResearch/hal-simplicity.svg?style=social) - hal-elements fork with Simplicity support for inspecting and building Liquid transactions
 - [simplicityhl-toolchain](https://github.com/BlockstreamResearch/simplicityhl-toolchain)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicityhl-toolchain.svg?style=social) - GitHub Action that installs the Simplex/SimplicityHL toolchain
 - [smplx-template](https://github.com/Arvolear/smplx-template)![stars](https://img.shields.io/github/stars/Arvolear/smplx-template.svg?style=social) - Starter template for Smplx Simplicity projects
-- [simplicity-opt](https://github.com/notnout/simplicity-opt)![stars](https://img.shields.io/github/stars/notnout/simplicity-opt.svg?style=social) - Compile-time e-graph optimizer for Simplicity/SimplicityHL targeting Liquid transaction weight
 - [bitcoin-stack](https://github.com/viniciusparede/bitcoin-stack)![stars](https://img.shields.io/github/stars/viniciusparede/bitcoin-stack.svg?style=social) - Docker Compose stack running Bitcoin Core and Elements (Liquid) over Tor
-- [Waterfalls](https://github.com/Blockstream/waterfalls)![stars](https://img.shields.io/github/stars/Blockstream/waterfalls.svg?style=social) - Descriptor scanning server for Bitcoin and Liquid light-client wallets
 - [Mosaik](https://github.com/kaleidoswap/mosaik)![stars](https://img.shields.io/github/stars/kaleidoswap/mosaik.svg?style=social) - DEX on Liquid where every order is a self-enforcing Simplicity covenant
 - [Simplicity DEX](https://github.com/Blockstream/simplicity-dex)![stars](https://img.shields.io/github/stars/Blockstream/simplicity-dex.svg?style=social) - Options trading on Liquid using Simplicity contracts
 - [simplicity-prediction-market](https://github.com/BlockstreamResearch/simplicity-prediction-market)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicity-prediction-market.svg?style=social) - Liquid Testnet prediction market settled by a Simplicity price oracle
@@ -153,7 +154,6 @@ This list tracks wallets, libraries, asset platforms, and tools in the Liquid ec
 - [SimplicityHL](https://github.com/BlockstreamResearch/SimplicityHL)![stars](https://img.shields.io/github/stars/BlockstreamResearch/SimplicityHL.svg?style=social) - High-level language that compiles to Simplicity bytecode.
 - [rust-secp256k1-zkp](https://github.com/BlockstreamResearch/rust-secp256k1-zkp)![stars](https://img.shields.io/github/stars/BlockstreamResearch/rust-secp256k1-zkp.svg?style=social) - Rust bindings for libsecp256k1-zkp — Confidential Assets and MuSig2 primitives powering Liquid.
 - [EmVault](https://github.com/gmikeska/emvault)![stars](https://img.shields.io/github/stars/gmikeska/emvault.svg?style=social) - Open-source Rust multisig custody library for Bitcoin and Liquid, created by the Emerald Foundation.
-- [elements-miniscript](https://github.com/ElementsProject/elements-miniscript)![stars](https://img.shields.io/github/stars/ElementsProject/elements-miniscript.svg?style=social) - rust-miniscript fork for Elements/Liquid descriptors and spending policies
 - [simplicityhl-std](https://github.com/BlockstreamResearch/simplicityhl-std)![stars](https://img.shields.io/github/stars/BlockstreamResearch/simplicityhl-std.svg?style=social) - Standard library for SimplicityHL contracts
 - [lwk-swift](https://github.com/Blockstream/lwk-swift)![stars](https://img.shields.io/github/stars/Blockstream/lwk-swift.svg?style=social) - Official Swift bindings for the Liquid Wallet Kit
 - [lwk-rn](https://github.com/Blockstream/lwk-rn)![stars](https://img.shields.io/github/stars/Blockstream/lwk-rn.svg?style=social) - React Native module for the Liquid Wallet Kit
@@ -171,7 +171,7 @@ This list tracks wallets, libraries, asset platforms, and tools in the Liquid ec
 ## Wallets
 - [Jade](https://blockstream.com/jade/) - Hardware wallet supporting Liquid Network
 - [Green](https://blockstream.com/app/) - Blockstream's Green wallet  
-- [Aqua](https://aqua.net/) - Aqua wallet 
+- [Aqua](https://aqua.net/) - JAN3 wallet for Bitcoin and Liquid
 - [Bull Bitcoin](https://wallet.bullbitcoin.com/en) - Bull Bitcoin wallet
 - [SideSwap](https://sideswap.io/) - Wallet for managing assets
 - [IbisWallet](https://github.com/aeonBTC/IbisWallet)![stars](https://img.shields.io/github/stars/aeonBTC/IbisWallet.svg?style=social) - Android Bitcoin wallet with Liquid Network support
